@@ -7,7 +7,7 @@
 -- A box pops up with the link selected: Ctrl+C, then paste it into your browser.
 
 local ADDON_NAME = ...
-local DEFAULT_BASE = "https://www.wowhead.com/"
+local DEFAULT_BASE = "https://www.wowhead.com/forever/"
 local MAX_HISTORY = 40
 
 BINDING_HEADER_WOWHEADLOOKUP = "WowheadLookup"

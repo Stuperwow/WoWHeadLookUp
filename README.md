@@ -1,4 +1,3 @@
-[README_2.md](https://github.com/user-attachments/files/35203904/README_2.md)
 # WowheadLookup
 
 A World of Warcraft: **Forever** addon that gets Wowhead links ready to copy, straight from the game.
@@ -18,7 +17,7 @@ WoW addons can't open a web browser, so this does the next best thing: it builds
 - **Mouseover keybind** — set "Look up what's under the mouse" in Options → Keybindings → AddOns → WowheadLookup. Hover an item, spell, or NPC (or target an NPC) and press it.
 - **History** — past lookups stay in the window. Click one to copy its link again.
 
-Links go straight to the right page when possible (`item=`, `spell=`, `quest=`, `npc=`, `object=`); plain text becomes a Wowhead search.
+Links point at Wowhead's **Forever** pages and go straight to the right page when possible (`item=`, `spell=`, `quest=`, `npc=`, `object=`); plain text becomes a Wowhead search.
 
 ## Commands
 
@@ -27,7 +26,7 @@ Links go straight to the right page when possible (`item=`, `spell=`, `quest=`, 
 | `/wh` | Show/hide the Wowhead window |
 | `/wh <search or link>` | Get a Wowhead link |
 | `/wh base <url>` | Change the site address (e.g. if you want a different game version's pages) |
-| `/wh base reset` | Go back to `https://www.wowhead.com/` |
+| `/wh base reset` | Go back to `https://www.wowhead.com/forever/` |
 | `/wh clear` | Clear the history |
 
 Not affiliated with Wowhead.
